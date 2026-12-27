@@ -46,10 +46,8 @@ void	empty_input(int c, char **v)
 
 char	**check_input(int c, char **v)
 {
-	int		ix;
 	char	**jnd;
 
-	ix = 0;
 	empty_input(c, v);
 	if (c == 2)
 		jnd = ft_split(v[1]);
